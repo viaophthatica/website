@@ -120,8 +120,6 @@ a.row:hover .t{color:var(--blue)}
 
 /* footer */
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 28px;border-top:1px solid var(--hair);margin-top:clamp(24px,4vw,48px);padding:22px 0 32px;color:var(--muted);font-size:14px}
-footer b{color:var(--ink);font-size:22px;font-weight:800;letter-spacing:-.02em}
-footer b i{font-style:normal;color:var(--blue)}
 footer .fnav{display:flex;flex-wrap:wrap;gap:6px 20px}
 footer .fnav a{text-decoration:none}
 footer .fnav a:hover{color:var(--ink)}
