@@ -4,214 +4,113 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Via Ophthatica.</title>
-<meta name="claude:search" content="Holding page for the Via Ophthatica website, an ophthalmology teaching platform. A large line-art eye seen through a slit lamp eyepiece, with the illumination arm travelling around it on an angle scale while the slit beam sweeps across the cornea and iris. Dark night ground, white type, a blue accent and links to the YouTube channel and X account. Also called a coming soon page or teaser landing page.">
-<meta name="description" content="Via Ophthatica. Something's on its way.">
+<meta name="description" content="Free ophthalmology teaching for medical students and interns. Video lectures, sheets and Anki cards.">
 <meta property="og:title" content="Via Ophthatica.">
-<meta property="og:description" content="Something's on its way. Keep your eyes open.">
-<link rel="icon" type="image/png" href="favicon.png">
+<meta property="og:description" content="Free ophthalmology teaching for medical students and interns. Video lectures, sheets and Anki cards.">
+
+<link rel="icon" type="image/png" href="/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:dark;--night:#0A0A0D;--ink:#FFFFFF;--muted:#8E8E96;--hair:#26262C;--blue:#1973EB;--disc:#F2B33D}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--night);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
+<link rel="stylesheet" href="/styles.css?v=1798291645">
 </head>
 <body>
 
-<style>
-.page{min-height:100vh;display:grid;grid-template-rows:auto 1fr auto;max-width:1240px;margin:0 auto;padding:28px clamp(16px,5vw,64px) 32px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;width:max-content}
-.brand img{width:44px;height:44px;display:block}
-.brand span{font-weight:800;font-size:22px;letter-spacing:-.02em}
-</style>
-<div class="page">
-<header>
-  <a class="brand" href="./" aria-label="Via Ophthatica. home"><img src="logo.png" alt="" width="44" height="44"><span>Via Ophthatica.</span></a>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="/" aria-label="Via Ophthatica. home"><img src="/logo.png" alt="" width="44" height="44"><span>Via Ophthatica.</span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="/tracks/">Tracks</a>
+    <a href="/made/">Made by Via Ophthatica.</a>
+    <a href="/about/">About</a>
+    <a href="/links/">Links</a>
+  </nav>
 </header>
+</div>
 
-<style>
-main{display:grid;align-content:center;justify-items:center;gap:clamp(18px,3.5vh,36px);padding:clamp(12px,3vh,40px) 0;text-align:center}
-.eye{width:min(600px,100%);height:auto;display:block}
-h1{margin:0;font-weight:800;font-size:clamp(34px,6.2vw,64px);line-height:1.05;letter-spacing:-.035em}
-h1 .m{color:var(--muted)}
-.links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:1.5px solid var(--blue);background:var(--blue);color:#fff}
-.btn small{font-weight:500;font-size:14px;opacity:.8}
-.btn.o{background:transparent;border-color:#3a3a44}
-.btn svg{width:18px;height:18px;flex:none}
-.btn:hover{background:#1462D6;border-color:#1462D6}
-.btn.o:hover{background:#16161c;border-color:#8E8E96}
-</style>
 <main>
-  <svg class="eye" id="eye" viewBox="0 -44 640 644" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <defs>
-      <clipPath id="field"><circle cx="320" cy="330" r="214"/></clipPath>
-      <clipPath id="open"><path d="M128 330 C200 226 300 206 360 214 C430 224 486 262 516 330 C470 402 404 438 320 440 C236 440 170 400 128 330 Z"/></clipPath>
-      <clipPath id="cornea"><circle cx="320" cy="330" r="92"/></clipPath>
-      <clipPath id="pupil"><circle cx="320" cy="330" r="33"/></clipPath>
-    </defs>
-
-    <!-- angle scale the illumination arm travels on -->
-    <g id="scale" stroke="#3a3a44" stroke-width="1.4"></g>
-    <g id="labels" fill="#8E8E96" font-family="Inter, sans-serif" font-size="13" font-weight="500" text-anchor="middle"></g>
-
-    <!-- eyepiece field -->
-    <circle cx="320" cy="330" r="218" fill="#050507" stroke="#26262C" stroke-width="2"/>
-    <g clip-path="url(#field)">
-      <rect x="0" y="100" width="640" height="460" fill="#0D0D12"/>
-      <!-- skin folds -->
-      <path d="M150 300 C220 196 420 186 500 290" stroke="#26262C" stroke-width="1.4"/>
-      <path d="M160 380 C230 452 410 456 480 384" stroke="#1d1d24" stroke-width="1.4"/>
-      <g clip-path="url(#open)">
-        <rect x="100" y="180" width="440" height="300" fill="#15151B"/>
-        <!-- conjunctival vessels -->
-        <g stroke="#2e2028" stroke-width="1">
-          <path d="M150 330 C170 322 190 330 214 318 M156 342 C182 344 196 352 222 346 M470 326 C450 320 438 330 418 322 M476 340 C452 346 440 340 420 352"/>
-        </g>
-        <circle cx="320" cy="330" r="92" fill="#1B1B23"/>
-        <g id="iris" stroke="#3b3b47" stroke-width="1"></g>
-        <path id="collar" stroke="#55556a" stroke-width="1.2"/>
-        <circle cx="320" cy="330" r="33" fill="#000"/>
-        <circle cx="320" cy="330" r="91" stroke="#8E8E96" stroke-width="1.2" opacity=".7"/>
-        <!-- the slit beam -->
-        <rect id="skinBeam" x="0" y="100" width="6" height="400" fill="#fff" opacity=".9"/>
-        <path id="sect" fill="#fff" opacity=".38" clip-path="url(#cornea)"/>
-        <rect id="lensSect" x="0" y="280" width="0" height="100" fill="#fff" opacity=".22" clip-path="url(#pupil)"/>
-        <circle cx="320" cy="330" r="33" fill="#000" opacity=".6"/>
-        <circle id="glint" cx="0" cy="306" r="3.5" fill="#fff"/>
-      </g>
-      <rect id="lidBeam" x="0" y="100" width="6" height="400" fill="#fff" opacity=".1"/>
-      <!-- lid margins and lashes -->
-      <path d="M128 330 C200 226 300 206 360 214 C430 224 486 262 516 330" stroke="#fff" stroke-width="1.8"/>
-      <path d="M128 330 C170 400 236 440 320 440 C404 438 470 402 516 330" stroke="#fff" stroke-width="1.6"/>
-      <path d="M136 322 C206 232 300 216 360 222 C428 232 480 268 508 322" stroke="#8E8E96" stroke-width="1" opacity=".7"/>
-      <g id="lashes" stroke="#fff" stroke-width="1.4"></g>
-      <path d="M128 330 C136 320 148 318 156 326 C150 338 136 340 128 330 Z" fill="#2a1d24" stroke="#8E8E96" stroke-width="1"/>
-    </g>
-    <circle cx="320" cy="330" r="218" stroke="#fff" stroke-width="1.8"/>
-    <!-- reticle ticks -->
-    <g stroke="#8E8E96" stroke-width="1.4">
-      <path d="M320 104 V118 M320 542 V556 M94 330 H108 M532 330 H546"/>
-    </g>
-
-    <!-- illumination arm on the scale -->
-    <polygon id="ray" fill="#fff" opacity=".14"/>
-    <g id="lamp">
-      <rect x="-15" y="-34" width="30" height="24" rx="6" fill="#0A0A0D" stroke="#fff" stroke-width="1.6"/>
-      <path d="M-8 -26 H8 M-8 -19 H8" stroke="#8E8E96" stroke-width="1.2"/>
-      <rect x="-5" y="-10" width="10" height="16" rx="2" fill="#0A0A0D" stroke="#fff" stroke-width="1.6"/>
-      <circle cx="0" cy="-22" r="0" fill="#F2B33D"/>
-    </g>
-    <circle id="mark" r="6" fill="#0A0A0D" stroke="#1973EB" stroke-width="2"/>
-    <circle id="markDot" r="2.4" fill="#1973EB"/>
-    <text id="deg" fill="#1973EB" font-family="Inter, sans-serif" font-weight="700" font-size="18" text-anchor="middle"></text>
-  </svg>
-
-  <h1><span class="m">Something's on its way.</span><br>Keep your eyes open.</h1>
-
-  <div class="links">
-    <a class="btn" href="https://www.youtube.com/@viaophthatica" rel="noopener">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.8 15.1V8.9l5.8 3.1-5.8 3.1Z"/></svg>
-      YouTube <small>@viaophthatica</small>
-    </a>
-    <a class="btn o" href="https://x.com/viaophthatica" rel="noopener">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.2l-7 8 8.2 10h-6.4l-5-6.2L5 21H1.8l7.5-8.6L1.4 3h6.6l4.5 5.7L17.8 3Zm-1.1 16.2h1.8L7 4.7H5.1l11.6 14.5Z"/></svg>
-      X <small>@viaophthatica</small>
-    </a>
+<div class="wrap">
+  <div class="hero">
+    <div class="text">
+      <h1><span class="m">An online ophthalmology</span><br>learning platform.</h1>
+      <div class="links">
+        <a class="btn" href="/tracks/abcs/">Start with the ABCs</a>
+        <a class="btn o" href="https://www.youtube.com/@viaophthatica" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.8 15.1V8.9l5.8 3.1-5.8 3.1Z"/></svg> YouTube</a>
+      </div>
+    </div>
+    <figure class="lamp">
+      <img src="/slit-lamp.svg?v=1798291645" alt="Slit lamp, side view" width="474" height="530">
+      <figcaption>Drawing based on a photo by <a href="https://commons.wikimedia.org/wiki/File:Retina_Group_slit_lamp_(side_view).jpg" rel="noopener">Ben Schumin</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a></figcaption>
+    </figure>
   </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="head"><div><h2><span class="m">Latest by</span> Via Ophthatica.</h2></div></div>
+    <div class="latest">
+      <a class="thumb" href="/tracks/abcs/slit-lamp-examination/" aria-label="Slit-Lamp Examination"><img src="https://i.ytimg.com/vi/c0lRQL9XCuE/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy"></a>
+      <div class="text">
+        <p class="label">Lecture</p>
+        <h3>Slit-Lamp Examination</h3>
+        <p class="muted">Dr. Abdulrahman Algwaiz</p>
+        <div class="chips"><span class="chip b">Video</span><span class="chip b">Anki</span></div>
+        <a class="btn" href="/tracks/abcs/slit-lamp-examination/">Open the lecture</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head">
+      <div><h2>Tracks</h2></div>
+      <a class="more" href="/tracks/">See all</a>
+    </div>
+    <div class="band"><span class="n">01</span><h2>The ABCs of Clinical Ophthalmology</h2></div>
+    <ol class="rows">
+  <li><a class="row" href="/tracks/abcs/ocular-history/">
+    <div class="tgt"></div>
+    <div><div class="t">Introduction to Ocular History</div><div class="who">Ahmed Najmi</div></div>
+    <div class="chips"><span class="chip b">Video</span><span class="chip b">PDF</span><span class="chip b">Sheet</span><span class="chip b">Anki</span></div>
+  </a></li>
+  <li><a class="row" href="/tracks/abcs/slit-lamp-examination/">
+    <div class="tgt"></div>
+    <div><div class="t">Slit-Lamp Examination</div><div class="who">Dr. Abdulrahman Algwaiz</div></div>
+    <div class="chips"><span class="chip b">Video</span><span class="chip b">Anki</span></div>
+  </a></li>
+</ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head">
+      <div><h2><span class="m">Made by</span> Via Ophthatica.</h2></div>
+      <a class="more" href="/made/">See all</a>
+    </div>
+    <div class="grid g3">
+      <a class="card" href="/made/#handouts"><h3>Handouts</h3><p class="meta">Manuals and clinic sheets</p></a>
+      <a class="card" href="/made/#anki"><h3>Anki cards</h3><p class="meta">One deck per lecture</p></a>
+      <a class="card" href="/made/#reading"><h3>Suggested further reading</h3><p class="meta">Books and sites worth your time</p></a>
+    </div>
+  </div>
+</section>
 </main>
 
-<style>
-footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;border-top:1px solid var(--hair);padding-top:20px;color:var(--muted);font-size:14px}
-footer b{color:var(--ink);font-size:22px;font-weight:800;letter-spacing:-.02em}
-footer b i{font-style:normal;color:var(--blue)}
-</style>
+<div class="wrap">
 <footer>
   <b><i>#</i>ChangingTheGame</b>
+  <nav class="fnav" aria-label="Footer">
+    <a href="/tracks/">Tracks</a>
+    <a href="/made/">Made by Via Ophthatica.</a>
+    <a href="/about/">About</a>
+    <a href="/links/">Links</a>
+  </nav>
   <span>© <span id="yr">2026</span> Via Ophthatica.</span>
 </footer>
 </div>
+<script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
 
-<script>
-{
-  const ns = "http://www.w3.org/2000/svg";
-  const $ = id => document.getElementById(id);
-  const C = { x: 320, y: 330 }, R = 262, MAX = 45;
-  $("yr").textContent = new Date().getFullYear();
-  const el = (tag, attrs, parent) => { const e = document.createElementNS(ns, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent.appendChild(e); return e; };
-  const at = (r, deg) => { const t = deg * Math.PI / 180; return [C.x + r * Math.sin(t), C.y - r * Math.cos(t)]; };
-
-  // angle scale: ticks every 5°, labels every 15°
-  for (let d = -60; d <= 60; d += 5) {
-    const long = d % 15 === 0, [x1, y1] = at(R - (long ? 12 : 6), d), [x2, y2] = at(R + (long ? 4 : 0), d);
-    el("line", { x1, y1, x2, y2, stroke: long ? "#8E8E96" : "#3a3a44" }, $("scale"));
-    if (long && d !== 0) { const [lx, ly] = at(R - 30, d); el("text", { x: lx, y: ly + 5 }, $("labels")).textContent = Math.abs(d) + "°"; }
-  }
-  const [ax0, ay0] = at(R, -60), [ax1, ay1] = at(R, 60);
-  el("path", { d: `M${ax0} ${ay0} A${R} ${R} 0 0 1 ${ax1} ${ay1}`, stroke: "#26262C" }, $("scale"));
-
-  // iris fibres and collarette
-  for (let i = 0; i < 96; i++) {
-    const a = i / 96 * Math.PI * 2, r1 = 36 + (i % 2) * 3, r2 = 86 + (i % 4);
-    el("line", { x1: C.x + r1 * Math.cos(a), y1: C.y + r1 * Math.sin(a), x2: C.x + r2 * Math.cos(a + .06), y2: C.y + r2 * Math.sin(a + .06) }, $("iris"));
-  }
-  let col = "";
-  for (let i = 0; i <= 120; i++) { const a = i / 120 * Math.PI * 2, r = 54 + 3 * Math.sin(a * 14); col += (i ? "L" : "M") + (C.x + r * Math.cos(a)).toFixed(1) + " " + (C.y + r * Math.sin(a)).toFixed(1); }
-  $("collar").setAttribute("d", col + "Z");
-
-  // upper lashes along the lid margin, a few lower ones
-  const bez = (p0, p1, p2, p3, t) => { const u = 1 - t; return [0, 1].map(k => u*u*u*p0[k] + 3*u*u*t*p1[k] + 3*u*t*t*p2[k] + t*t*t*p3[k]); };
-  for (let i = 1; i < 22; i++) {
-    const t = i / 22, [x, y] = t < .5 ? bez([128,330],[200,226],[300,206],[360,214], t * 2) : bez([360,214],[430,224],[486,262],[516,330], t * 2 - 1);
-    const lean = (t - .45) * 22, len = 13 + 6 * Math.sin(Math.PI * t);
-    el("path", { d: `M${x.toFixed(1)} ${y.toFixed(1)} q${(lean * .4).toFixed(1)} ${(-len * .7).toFixed(1)} ${lean.toFixed(1)} ${(-len).toFixed(1)}` }, $("lashes"));
-  }
-  for (let i = 3; i < 12; i++) {
-    const t = i / 14, [x, y] = t < .5 ? bez([128,330],[170,400],[236,440],[320,440], t * 2) : bez([320,440],[404,438],[470,402],[516,330], t * 2 - 1);
-    el("path", { d: `M${x.toFixed(1)} ${y.toFixed(1)} l${((t - .5) * 8).toFixed(1)} 7`, opacity: .6 }, $("lashes"));
-  }
-
-  const parts = ["skinBeam", "lidBeam", "sect", "lensSect", "glint", "ray", "lamp", "mark", "markDot", "deg"].reduce((o, k) => (o[k] = $(k), o), {});
-
-  function draw(theta) {
-    const t = theta * Math.PI / 180;
-    // the slit falls across the eye on the side the arm sits
-    const x = C.x + 118 * (theta / MAX);
-    parts.skinBeam.setAttribute("x", (x - 3).toFixed(1));
-    parts.lidBeam.setAttribute("x", (x - 3).toFixed(1));
-    // corneal optical section: a bowed band that opens with the angle, thickest at the apex
-    const w = -26 * Math.sin(t), pts = [];
-    for (let y = 230; y <= 430; y += 10) { const k = Math.max(0, 1 - ((y - C.y) / 100) ** 2); pts.push([x + w * Math.sqrt(k), y]); }
-    parts.sect.setAttribute("d", `M${x} 230 ` + pts.map(p => `L${p[0].toFixed(1)} ${p[1]}`).join(" ") + ` L${x} 430 Z`);
-    const lw = 2.4 * w;
-    parts.lensSect.setAttribute("x", (lw >= 0 ? x + lw * .6 : x + lw * 1.6).toFixed(1));
-    parts.lensSect.setAttribute("width", Math.abs(lw).toFixed(1));
-    parts.glint.setAttribute("cx", (x + w * .5).toFixed(1));
-    // the arm on the scale, and its light heading for the eye
-    const [mx, my] = at(R, theta), [lx, ly] = at(R + 26, theta);
-    parts.mark.setAttribute("cx", mx.toFixed(1)); parts.mark.setAttribute("cy", my.toFixed(1));
-    parts.markDot.setAttribute("cx", mx.toFixed(1)); parts.markDot.setAttribute("cy", my.toFixed(1));
-    parts.lamp.setAttribute("transform", `translate(${lx.toFixed(1)} ${ly.toFixed(1)}) rotate(${theta.toFixed(2)})`);
-    const dx = x - mx, dy = C.y - my, n = Math.hypot(dx, dy), nx = -dy / n, ny = dx / n;
-    const ex = mx + dx * .36, ey = my + dy * .36;
-    parts.ray.setAttribute("points", `${(mx + nx * 5).toFixed(1)},${(my + ny * 5).toFixed(1)} ${(mx - nx * 5).toFixed(1)},${(my - ny * 5).toFixed(1)} ${(ex - nx * 2).toFixed(1)},${(ey - ny * 2).toFixed(1)} ${(ex + nx * 2).toFixed(1)},${(ey + ny * 2).toFixed(1)}`);
-    const [tx, ty] = at(R + 86, theta);
-    parts.deg.setAttribute("x", tx.toFixed(1)); parts.deg.setAttribute("y", (ty + 6).toFixed(1));
-    parts.deg.textContent = Math.round(Math.abs(theta)) + "°";
-  }
-
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) draw(30);
-  else {
-    const start = performance.now(), period = 9000;
-    const loop = now => { draw(MAX * Math.sin(((now - start) % period) / period * Math.PI * 2)); requestAnimationFrame(loop); };
-    requestAnimationFrame(loop);
-  }
-}
-</script>
 </body>
 </html>
